@@ -61,5 +61,5 @@
 </p>
 
 
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rafaelalmeidab&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="rafaelalmeidab" />
-<img align="center" height="165" src="https://github-readme-stats.vercel.app/api?username=rafaelalmeidab&show_icons=true&locale=en&theme=tokyonight" alt="rafaelalmeidab" />
+<!--<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rafaelalmeidab&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="rafaelalmeidab" />
+<img align="center" height="165" src="https://github-readme-stats.vercel.app/api?username=rafaelalmeidab&show_icons=true&locale=en&theme=tokyonight" alt="rafaelalmeidab" />-->
