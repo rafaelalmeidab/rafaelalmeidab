@@ -23,7 +23,8 @@ Focused on software architecture, scalable systems, API design and AI-assisted d
   <li>Business rules analysis and technical solution design</li>
   <li>AI-assisted development workflows to improve productivity, code quality and problem-solving</li>
   <li>Practical application of Generative AI tools in software development</li>
-  <li>Interested in Software Architecture, Design Patterns, Clean Code and Scalable Systems</li>
+  <li>Focused on Software Architecture, Design Patterns, Clean Code and Scalable Systems</li>
+  <li>Leveraging Generative AI and AI-Driven Development practices to improve productivity and software quality</li>
 </ul>
 
 <h3 align="left">Connect with me</h3>
